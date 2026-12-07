@@ -8,38 +8,6 @@
     "height": 840
   },
   {
-    "title": "By the Sea",
-    "alt": "A tiled tower rises against a hazy ocean horizon.",
-    "description": "A tiled tower rises against a hazy ocean horizon.",
-    "image": "/images/by-the-sea.webp",
-    "width": 840,
-    "height": 1260
-  },
-  {
-    "title": "Half Smile",
-    "alt": "Strands of hair catch the light across a smiling face.",
-    "description": "Strands of hair catch the light across a smiling face.",
-    "image": "/images/half-smile.webp",
-    "width": 1260,
-    "height": 840
-  },
-  {
-    "title": "Across the Valley",
-    "alt": "Railway tracks curve across a stone viaduct into the trees.",
-    "description": "Railway tracks curve across a stone viaduct into the trees.",
-    "image": "/images/across-the-valley.webp",
-    "width": 840,
-    "height": 1260
-  },
-  {
-    "title": "Street Colours",
-    "alt": "A woman in red sits beside goods arranged on the pavement.",
-    "description": "A woman in red sits beside goods arranged on the pavement.",
-    "image": "/images/street-colours.webp",
-    "width": 1260,
-    "height": 840
-  },
-  {
     "title": "Shore Break",
     "alt": "A passing surfboard frames a surfer riding a small wave.",
     "description": "A passing surfboard frames a surfer riding a small wave.",
@@ -56,12 +24,20 @@
     "height": 840
   },
   {
-    "title": "Eyes Closed",
-    "alt": "Fine shadows cross a closed eyelid in black and white.",
-    "description": "Fine shadows cross a closed eyelid in black and white.",
-    "image": "/images/eyes-closed.webp",
-    "width": 1260,
-    "height": 840
+    "title": "Last Horizon",
+    "alt": "A thin streak of light hangs above a softly blurred monochrome shore.",
+    "description": "A thin streak of light hangs above a softly blurred monochrome shore.",
+    "image": "/images/last-horizon.webp",
+    "width": 840,
+    "height": 1260
+  },
+  {
+    "title": "By the Sea",
+    "alt": "A tiled tower rises against a hazy ocean horizon.",
+    "description": "A tiled tower rises against a hazy ocean horizon.",
+    "image": "/images/by-the-sea.webp",
+    "width": 840,
+    "height": 1260
   },
   {
     "title": "Between Trains",
@@ -72,34 +48,10 @@
     "height": 1260
   },
   {
-    "title": "At the Treeline",
-    "alt": "A buffalo stands in profile where shade meets sunlit grass.",
-    "description": "A buffalo stands in profile where shade meets sunlit grass.",
-    "image": "/images/at-the-treeline.webp",
-    "width": 840,
-    "height": 1260
-  },
-  {
-    "title": "Last Horizon",
-    "alt": "A thin streak of light hangs above a softly blurred monochrome shore.",
-    "description": "A thin streak of light hangs above a softly blurred monochrome shore.",
-    "image": "/images/last-horizon.webp",
-    "width": 840,
-    "height": 1260
-  },
-  {
-    "title": "The Handwritten Page",
-    "alt": "A man holds a handwritten page beneath a leafy canopy.",
-    "description": "A man holds a handwritten page beneath a leafy canopy.",
-    "image": "/images/the-handwritten-page.webp",
-    "width": 840,
-    "height": 1260
-  },
-  {
-    "title": "On the Sand",
-    "alt": "A silver bangle catches the light above a bent knee.",
-    "description": "A silver bangle catches the light above a bent knee.",
-    "image": "/images/on-the-sand.webp",
+    "title": "Across the Valley",
+    "alt": "Railway tracks curve across a stone viaduct into the trees.",
+    "description": "Railway tracks curve across a stone viaduct into the trees.",
+    "image": "/images/across-the-valley.webp",
     "width": 840,
     "height": 1260
   },
@@ -112,18 +64,50 @@
     "height": 1260
   },
   {
-    "title": "Amber Light",
-    "alt": "Warm sunlight picks out the green of an iris.",
-    "description": "Warm sunlight picks out the green of an iris.",
-    "image": "/images/amber-light.webp",
+    "title": "Street Colours",
+    "alt": "A woman in red sits beside goods arranged on the pavement.",
+    "description": "A woman in red sits beside goods arranged on the pavement.",
+    "image": "/images/street-colours.webp",
+    "width": 1260,
+    "height": 840
+  },
+  {
+    "title": "The Handwritten Page",
+    "alt": "A man holds a handwritten page beneath a leafy canopy.",
+    "description": "A man holds a handwritten page beneath a leafy canopy.",
+    "image": "/images/the-handwritten-page.webp",
     "width": 840,
     "height": 1260
   },
   {
-    "title": "Forest Floor",
-    "alt": "Three grey monkeys sit among branches and fallen leaves.",
-    "description": "Three grey monkeys sit among branches and fallen leaves.",
-    "image": "/images/forest-floor.webp",
+    "title": "Half Smile",
+    "alt": "Strands of hair catch the light across a smiling face.",
+    "description": "Strands of hair catch the light across a smiling face.",
+    "image": "/images/half-smile.webp",
+    "width": 1260,
+    "height": 840
+  },
+  {
+    "title": "Eyes Closed",
+    "alt": "Fine shadows cross a closed eyelid in black and white.",
+    "description": "Fine shadows cross a closed eyelid in black and white.",
+    "image": "/images/eyes-closed.webp",
+    "width": 1260,
+    "height": 840
+  },
+  {
+    "title": "On the Sand",
+    "alt": "A silver bangle catches the light above a bent knee.",
+    "description": "A silver bangle catches the light above a bent knee.",
+    "image": "/images/on-the-sand.webp",
+    "width": 840,
+    "height": 1260
+  },
+  {
+    "title": "Amber Light",
+    "alt": "Warm sunlight picks out the green of an iris.",
+    "description": "Warm sunlight picks out the green of an iris.",
+    "image": "/images/amber-light.webp",
     "width": 840,
     "height": 1260
   },
@@ -141,6 +125,22 @@
     "description": "A buffalo faces the camera, its curved horns catching the light.",
     "image": "/images/face-to-face.webp",
     "width": 839,
+    "height": 1260
+  },
+  {
+    "title": "At the Treeline",
+    "alt": "A buffalo stands in profile where shade meets sunlit grass.",
+    "description": "A buffalo stands in profile where shade meets sunlit grass.",
+    "image": "/images/at-the-treeline.webp",
+    "width": 840,
+    "height": 1260
+  },
+  {
+    "title": "Forest Floor",
+    "alt": "Three grey monkeys sit among branches and fallen leaves.",
+    "description": "Three grey monkeys sit among branches and fallen leaves.",
+    "image": "/images/forest-floor.webp",
+    "width": 840,
     "height": 1260
   }
 ]

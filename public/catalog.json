@@ -1,6 +1,6 @@
 [
   {
-    "title": "Green Room",
+    "title": "Lost in Time",
     "alt": "A surfer tucks beneath a green barrel under a golden sky.",
     "position": "72% 64%",
     "description": "A surfer tucks beneath a green barrel under a golden sky.",
@@ -30,9 +30,14 @@
         "variant": ""
       }
     ],
-    "image": "/images/green-room.webp",
+    "image": "/product-mockups/lost-in-time-nordly-wide.jpg",
     "width": 2000,
-    "height": 1125
+    "height": 1125,
+    "mockups": [
+      "/product-mockups/lost-in-time-nordly-wide.jpg",
+      "/product-mockups/lost-in-time-v154.jpg",
+      "/product-mockups/lost-in-time-room-wide.jpg"
+    ]
   },
   {
     "title": "Admiration",
@@ -65,12 +70,17 @@
         "variant": ""
       }
     ],
-    "image": "/images/admiration.webp",
+    "image": "/product-mockups/admiration-v147.jpg",
     "width": 1133,
-    "height": 1700
+    "height": 1700,
+    "mockups": [
+      "/product-mockups/admiration-v147.jpg",
+      "/product-mockups/admiration-room-detail.jpg",
+      "/product-mockups/admiration-room-wide.jpg"
+    ]
   },
   {
-    "title": "Monochrome",
+    "title": "Swash 1",
     "alt": "A lone surfer turns on the shoulder of a wave beneath a wide grey sky.",
     "position": "72% 54%",
     "description": "A lone surfer turns on the shoulder of a wave beneath a wide grey sky.",
@@ -100,9 +110,14 @@
         "variant": ""
       }
     ],
-    "image": "/images/monochrome.webp",
+    "image": "/product-mockups/swash-nordly.jpg",
     "width": 1700,
-    "height": 1275
+    "height": 1275,
+    "mockups": [
+      "/product-mockups/swash-nordly.jpg",
+      "/product-mockups/swash-v154.jpg",
+      "/product-mockups/swash-room.jpg"
+    ]
   },
   {
     "title": "Inside the Frame",
@@ -135,12 +150,17 @@
         "variant": ""
       }
     ],
-    "image": "/images/inside-the-frame.webp",
+    "image": "/product-mockups/inside-frame-nordly.jpg",
     "width": 1500,
-    "height": 1000
+    "height": 1000,
+    "mockups": [
+      "/product-mockups/inside-frame-nordly.jpg",
+      "/product-mockups/inside-frame-v154.jpg",
+      "/product-mockups/inside-frame-room.jpg"
+    ]
   },
   {
-    "title": "Untethered",
+    "title": "Freefall",
     "id": "untethered",
     "collection": "Black and White",
     "description": "A riderless surfboard hangs above the whitewater between two lines of swell.",
@@ -170,12 +190,17 @@
         "variant": ""
       }
     ],
-    "image": "/images/untethered.webp",
+    "image": "/product-mockups/freefall-v147.jpg",
     "width": 1000,
-    "height": 1500
+    "height": 1500,
+    "mockups": [
+      "/product-mockups/freefall-v147.jpg",
+      "/product-mockups/freefall-print-detail.jpg",
+      "/product-mockups/freefall-room-detail.jpg"
+    ]
   },
   {
-    "title": "Amber Turn",
+    "title": "Golden Release",
     "id": "amber-turn",
     "collection": "Coastal",
     "description": "An amber wash of light surrounds a surfer throwing spray off the lip.",
@@ -205,8 +230,13 @@
         "variant": ""
       }
     ],
-    "image": "/images/amber-turn.webp",
+    "image": "/product-mockups/golden-release-nordly.jpg",
     "width": 1500,
-    "height": 1000
+    "height": 1000,
+    "mockups": [
+      "/product-mockups/golden-release-nordly.jpg",
+      "/product-mockups/golden-release-print.jpg",
+      "/product-mockups/golden-release-room.jpg"
+    ]
   }
 ]
