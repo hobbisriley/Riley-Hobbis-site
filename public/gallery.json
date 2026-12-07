@@ -1,0 +1,146 @@
+[
+  {
+    "title": "Green Wall",
+    "alt": "A surfer follows the face of a green breaking wave.",
+    "description": "A surfer follows the face of a green breaking wave.",
+    "image": "/images/green-wall.webp",
+    "width": 1260,
+    "height": 840
+  },
+  {
+    "title": "By the Sea",
+    "alt": "A tiled tower rises against a hazy ocean horizon.",
+    "description": "A tiled tower rises against a hazy ocean horizon.",
+    "image": "/images/by-the-sea.webp",
+    "width": 840,
+    "height": 1260
+  },
+  {
+    "title": "Half Smile",
+    "alt": "Strands of hair catch the light across a smiling face.",
+    "description": "Strands of hair catch the light across a smiling face.",
+    "image": "/images/half-smile.webp",
+    "width": 1260,
+    "height": 840
+  },
+  {
+    "title": "Across the Valley",
+    "alt": "Railway tracks curve across a stone viaduct into the trees.",
+    "description": "Railway tracks curve across a stone viaduct into the trees.",
+    "image": "/images/across-the-valley.webp",
+    "width": 840,
+    "height": 1260
+  },
+  {
+    "title": "Street Colours",
+    "alt": "A woman in red sits beside goods arranged on the pavement.",
+    "description": "A woman in red sits beside goods arranged on the pavement.",
+    "image": "/images/street-colours.webp",
+    "width": 1260,
+    "height": 840
+  },
+  {
+    "title": "Shore Break",
+    "alt": "A passing surfboard frames a surfer riding a small wave.",
+    "description": "A passing surfboard frames a surfer riding a small wave.",
+    "image": "/images/shore-break.webp",
+    "width": 840,
+    "height": 1260
+  },
+  {
+    "title": "Sea Breeze",
+    "alt": "Backlit hair and a shoulder fill the frame beside the sea.",
+    "description": "Backlit hair and a shoulder fill the frame beside the sea.",
+    "image": "/images/sea-breeze.webp",
+    "width": 1260,
+    "height": 840
+  },
+  {
+    "title": "Eyes Closed",
+    "alt": "Fine shadows cross a closed eyelid in black and white.",
+    "description": "Fine shadows cross a closed eyelid in black and white.",
+    "image": "/images/eyes-closed.webp",
+    "width": 1260,
+    "height": 840
+  },
+  {
+    "title": "Between Trains",
+    "alt": "Two men sit talking on a palm-lined stretch of track.",
+    "description": "Two men sit talking on a palm-lined stretch of track.",
+    "image": "/images/between-trains.webp",
+    "width": 840,
+    "height": 1260
+  },
+  {
+    "title": "At the Treeline",
+    "alt": "A buffalo stands in profile where shade meets sunlit grass.",
+    "description": "A buffalo stands in profile where shade meets sunlit grass.",
+    "image": "/images/at-the-treeline.webp",
+    "width": 840,
+    "height": 1260
+  },
+  {
+    "title": "Last Horizon",
+    "alt": "A thin streak of light hangs above a softly blurred monochrome shore.",
+    "description": "A thin streak of light hangs above a softly blurred monochrome shore.",
+    "image": "/images/last-horizon.webp",
+    "width": 840,
+    "height": 1260
+  },
+  {
+    "title": "The Handwritten Page",
+    "alt": "A man holds a handwritten page beneath a leafy canopy.",
+    "description": "A man holds a handwritten page beneath a leafy canopy.",
+    "image": "/images/the-handwritten-page.webp",
+    "width": 840,
+    "height": 1260
+  },
+  {
+    "title": "On the Sand",
+    "alt": "A silver bangle catches the light above a bent knee.",
+    "description": "A silver bangle catches the light above a bent knee.",
+    "image": "/images/on-the-sand.webp",
+    "width": 840,
+    "height": 1260
+  },
+  {
+    "title": "Along the Line",
+    "alt": "A barefoot man walks between the rails carrying a bag.",
+    "description": "A barefoot man walks between the rails carrying a bag.",
+    "image": "/images/along-the-line.webp",
+    "width": 840,
+    "height": 1260
+  },
+  {
+    "title": "Amber Light",
+    "alt": "Warm sunlight picks out the green of an iris.",
+    "description": "Warm sunlight picks out the green of an iris.",
+    "image": "/images/amber-light.webp",
+    "width": 840,
+    "height": 1260
+  },
+  {
+    "title": "Forest Floor",
+    "alt": "Three grey monkeys sit among branches and fallen leaves.",
+    "description": "Three grey monkeys sit among branches and fallen leaves.",
+    "image": "/images/forest-floor.webp",
+    "width": 840,
+    "height": 1260
+  },
+  {
+    "title": "Elephant Study",
+    "alt": "A close view of an elephant’s eye and mottled ear.",
+    "description": "A close view of an elephant’s eye and mottled ear.",
+    "image": "/images/elephant-study.webp",
+    "width": 840,
+    "height": 1260
+  },
+  {
+    "title": "Face to Face",
+    "alt": "A buffalo faces the camera, its curved horns catching the light.",
+    "description": "A buffalo faces the camera, its curved horns catching the light.",
+    "image": "/images/face-to-face.webp",
+    "width": 839,
+    "height": 1260
+  }
+]

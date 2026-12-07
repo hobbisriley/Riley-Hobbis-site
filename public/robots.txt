@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://riley-hobbis-photo.pages.dev/sitemap.xml
