@@ -90,3 +90,12 @@ img{display:block;max-width:100%} a{color:inherit;text-decoration:none} button,s
 @media(min-width:761px) and (max-width:1100px){.gallery-grid{columns:3;column-gap:13px}.gallery-item{margin-bottom:13px}}
 @media(max-width:760px){.gallery-grid{columns:2;column-gap:10px}.gallery-item{margin-bottom:10px}}
 @media(max-width:420px){.gallery-grid{columns:1;max-width:560px}.gallery-item{margin-bottom:14px}}
+
+/* Ordered rows keep the stills easy to scan without trimming any image. */
+.gallery-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-items:start;gap:16px}
+.gallery-item{display:block;width:auto;height:auto;margin:0;break-inside:auto;overflow:visible;grid-column:auto!important;grid-row:auto!important}
+.gallery-item:nth-child(n){grid-column:auto;grid-row:auto}
+.gallery-item img{display:block;width:100%;height:auto;object-fit:contain;transform:none!important}
+@media(min-width:761px) and (max-width:1100px){.gallery-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}}
+@media(max-width:760px){.gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.gallery-item:nth-child(n){grid-column:auto;grid-row:auto}}
+@media(max-width:420px){.gallery-grid{grid-template-columns:1fr;max-width:560px;margin-left:auto;margin-right:auto;gap:14px}}
