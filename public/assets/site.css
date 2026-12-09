@@ -87,3 +87,6 @@ img{display:block;max-width:100%} a{color:inherit;text-decoration:none} button,s
 @media(max-width:760px){.split-feature{min-height:0!important}.split-feature img{max-height:none;object-fit:contain!important}}
 /* Keep the mockup frame edge out of the Coastal collection preview. */
 .collection-card img.clean-print-edge{clip-path:inset(1.8%)}
+
+/* Keep shop detail pages focused on the print itself. */
+.product-info .lede,.product-info .product-story{display:none}
