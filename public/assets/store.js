@@ -58,7 +58,7 @@
     const preferred = ['USD','EUR','GBP','AUD','CAD'];
     function options(codes) { menu.replaceChildren(...codes.map(code => new Option(code + ' · ' + names.of(code),code))); menu.value = displayCurrency; }
     function apply(code) {
-      displayCurrency = rates[code] > 0 ? code : 'EUR'; menu.value = displayCurrency;
+      displayCurrency = preferred.includes(code) && rates[code] > 0 ? code : 'EUR'; menu.value = displayCurrency;
       const size = document.querySelector('[data-size]'), selected = size?.value;
       renderOptions(); if (size) size.value = selected; syncPrices(); renderCart();
       notices.forEach(p => p.hidden = displayCurrency === 'EUR');
@@ -68,12 +68,12 @@
     try {
       const response = await fetch('https://open.er-api.com/v6/latest/EUR');
       const data = await response.json(); if (data.result !== 'success' || data.base_code !== 'EUR') return;
-      rates = data.rates; options([...preferred,...Object.keys(rates).filter(c=>!preferred.includes(c)).sort()]);
+      rates = data.rates; options(preferred);
       menu.addEventListener('change',()=>{apply(menu.value);localStorage.setItem('rh-display-currency',displayCurrency)});
       const country = await countryRequest;
-      const special = {US:'USD',GB:'GBP',AU:'AUD',CA:'CAD',CH:'CHF',JP:'JPY',CN:'CNY',IN:'INR',NZ:'NZD',ZA:'ZAR',KR:'KRW',LK:'LKR',SG:'SGD',HK:'HKD',DK:'DKK',NO:'NOK',SE:'SEK',PL:'PLN',MX:'MXN',BR:'BRL',AE:'AED',TH:'THB',PH:'PHP',ID:'IDR',VN:'VND',IL:'ILS',TR:'TRY',TW:'TWD',CZ:'CZK',HU:'HUF',RO:'RON',MY:'MYR',SA:'SAR',EG:'EGP',CO:'COP',AR:'ARS',CL:'CLP',PE:'PEN',IS:'ISK',MA:'MAD',CR:'CRC',DO:'DOP',UA:'UAH',BH:'BHD',JO:'JOD',KW:'KWD',OM:'OMR',QA:'QAR',BG:'EUR'};
-      const inferred = special[country] || Object.keys(rates).find(code=>country && code.startsWith(country)) || 'EUR';
-      apply(localStorage.getItem('rh-display-currency') || inferred);
+      const localCurrency = {US:'USD', GB:'GBP', AU:'AUD', CA:'CAD', PR:'USD', VI:'USD', GU:'USD', AS:'USD', MP:'USD', EC:'USD', SV:'USD', TL:'USD', MH:'USD', FM:'USD', PW:'USD', VG:'USD', TC:'USD', BQ:'USD', IO:'USD', CX:'AUD', CC:'AUD', NF:'AUD', KI:'AUD', NR:'AUD', TV:'AUD', GS:'GBP'};
+      const saved = localStorage.getItem('rh-display-currency');
+      apply(preferred.includes(saved) ? saved : localCurrency[country] || 'EUR');
     } catch { apply('EUR'); }
   }
   installCurrencyMenu();
