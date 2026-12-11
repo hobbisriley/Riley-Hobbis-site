@@ -86,16 +86,13 @@ img{display:block;max-width:100%} a{color:inherit;text-decoration:none} button,s
 .split-feature{min-height:0!important;align-items:center}.split-feature img{height:auto!important;min-height:0!important;max-height:700px;object-fit:contain!important;align-self:center}
 @media(max-width:760px){.split-feature{min-height:0!important}.split-feature img{max-height:none;object-fit:contain!important}}
 /* Keep the mockup frame edge out of the Coastal collection preview. */
-.collection-card img.clean-print-edge{clip-path:inset(1.8%)}
 
 /* Keep shop detail pages focused on the print itself. */
-.product-info .lede,.product-info .product-story{display:none}
+.product-info .lede{display:block;font-size:1rem;line-height:1.6}
 
 
 /* Consistent full-bleed collection previews */
 .collection-card img{width:100%;height:100%;object-fit:cover;object-position:center}
-.collection-card img.clean-print-edge{clip-path:none!important;transform:none!important}
-.collection-card:hover img.clean-print-edge{transform:scale(1.035)!important}
 
 /* Product shipping summary */
 .shipping-summary{margin:18px 0 24px;padding:14px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-size:13px;color:var(--muted)}
@@ -107,3 +104,7 @@ img{display:block;max-width:100%} a{color:inherit;text-decoration:none} button,s
 .shipping-page h2{font-size:22px;letter-spacing:-.03em;font-weight:500;margin:42px 0 10px}
 .shipping-page p,.shipping-page li{color:var(--muted);font-size:15px;line-height:1.8}
 .shipping-page .eyebrow{color:var(--muted)}
+.about-preview{display:grid;grid-template-columns:minmax(170px,300px) minmax(0,550px);gap:clamp(28px,6vw,90px);align-items:center}
+.about-preview img{display:block;width:100%;height:auto}
+.about-preview .section-intro{display:block}
+@media(max-width:600px){.about-preview{grid-template-columns:1fr}.about-preview img{width:min(70%,280px)}}
